@@ -146,4 +146,4 @@ The manual test and tuning notes for the hook live in `.claude/skills/ah-ah-ah-l
 
 ## License
 
-This repository does not include a license file.
+Licensed under [MITNC-1.0](LICENSE) (MIT + NO CLAUDE).

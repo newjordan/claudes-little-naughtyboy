@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=69"]
+requires = ["setuptools>=77.0.3"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -8,6 +8,8 @@ version = "0.1.0"
 description = "Claude Code hook that opens a lockout popup when an LLM-research cutoff or reroute mentions Opus 4."
 readme = "README.md"
 requires-python = ">=3.10"
+license = "LicenseRef-MITNC-1.0"
+license-files = ["LICENSE"]
 keywords = ["claude-code", "hooks"]
 
 [project.optional-dependencies]
